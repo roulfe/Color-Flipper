@@ -1,0 +1,25 @@
+.button {
+  padding: 10px 20px;
+  margin: 5px;
+  font-size: 16px;
+  cursor: pointer;
+  border-style: solid;
+  border-width: 2px;
+  border-color: black;
+  border-radius: 10px;
+}
+
+#red-btn {
+  background-color: red;
+  color: white;
+}
+
+#green-btn {
+  background-color: green;
+  color: white;
+}
+
+#blue-btn {
+  background-color: blue;
+  color: white;
+}
